@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 355" fill="none">
+<defs>
+<linearGradient id="sky" x2="1" y2=".5"><stop stop-color="#e2f5e9"/><stop offset="1" stop-color="#c1eae1"/></linearGradient>
+<linearGradient id="fog"><stop stop-color="#e2f5e9"/><stop offset="1" stop-color="#e2f5e9" stop-opacity="0"/></linearGradient>
+<linearGradient id="hill" x2="0" y2="1"><stop stop-color="#2c9a85"/><stop offset="1" stop-color="#0d615c"/></linearGradient>
+<pattern id="graph" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" stroke="#fff" opacity=".52"/></pattern>
+<path id="pine" d="M0 0l-8 22h4l-9 18h7l-10 19h32L6 40h7L4 22h4z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h760v355H0z"/><path fill="url(#graph)" d="M0 0h760v355H0z"/>
+<circle cx="617" cy="130" r="72" fill="#ffdf8f"/><circle cx="617" cy="130" r="82" stroke="#fff" opacity=".7"/>
+<path fill="#fff" opacity=".84" d="M428 99q4-12 23-13q16-30 39-2q22-4 28 15zm220 29q4-8 18-9q14-26 34 0q13-1 19 9z"/>
+<path fill="#91d4c0" d="M220 310L476 151l44 31 73-34 49 25 118-87v269H190z"/>
+<path fill="#72bcac" d="M354 321L540 138l13-5 28-32 95 123 84-40v171H313z"/>
+<path fill="#fff" opacity=".86" d="M522 156l18-18 13-5 28-32 44 57-29-19-11 4-9-16-12 17-13-3z"/>
+<path fill="#449f92" d="M282 311l164-118 36 16 48-24 119 81 111-63v152H266z"/>
+<path fill="#c6e8cf" d="M350 249q157 30 410-5v111H350z"/>
+<path fill="url(#hill)" d="M760 143Q651 256 468 287Q402 300 318 355H760z"/>
+<path fill="#f3ecc6" d="M525 277q-105 10-35 26t-28 52h80q84-35-28-56t11-22"/>
+<path fill="#085951" d="M760 245Q657 330 529 355h231z"/>
+<g fill="#105e54"><use href="#pine" transform="translate(721 172) scale(2.4)"/><use href="#pine" transform="translate(673 226) scale(1.5)"/><use href="#pine" transform="translate(635 261) scale(.95)"/><use href="#pine" transform="translate(746 226) scale(1.5)"/></g>
+<path fill="url(#fog)" d="M0 0h500v355H0z"/>
+<path d="M337 235c33-69 127-55 110-107-14-42-63 16-1 11s41-44 88-70" stroke="#328c78" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 8"/>
+<g transform="translate(506 27) rotate(-6 48 30)"><path d="M0 29L104 0 55 64 32 44Z" fill="#fff"/><path d="M32 44L104 0 41 48 35 69z" fill="#71baa9"/><path d="M35 69l6-21 12 12z" fill="#377e72"/></g></svg>
